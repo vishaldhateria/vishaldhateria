@@ -1,10 +1,12 @@
-<p align="center"><img src="./assets/profile-banner.svg" alt="Vishal Dhateria — Technical Product and Engineering Lead" width="100%" /></p>
+<p align="center"><img src="./assets/profile-banner.svg" alt="Vishal Dhateria — Forward Deployed Engineer and Engineering Lead" width="100%" /></p>
 
 <div align="center">
 
 # Vishal Dhateria
 
-### Technical Product & Engineering Lead
+### Forward Deployed Engineer · Engineering Lead
+
+**AI Agents, RAG & Data Platforms**
 
 **I turn ambiguous business workflows into production-grade AI, data, and SaaS products.**
 
